@@ -1,6 +1,6 @@
 {
   "pack": "dress-circle",
-  "version": 4,
+  "version": 5,
   "updated": "31 Dec 2026",
   "playlists": [
     {"name": "Karaoke", "list": "PLxmjcPrQXhu0u3ATiozzz1Hqzj8ZZerOJ", "note": "Karaoke tracks: the music without the singing."},
@@ -50,7 +50,18 @@
       "🚰💪 🇮🇳✊",
       "🔥 ❓🔢👨👨👨",
       "🙋➡️👉❓",
-      "🙏✨ 👫"
+      "🙏✨ 👫",
+      "👑👩 ✈️1️⃣",
+      "🧠❌ 🌀🏰",
+      "1️⃣2️⃣❌ 🔄",
+      "🤵🇮🇳 👿😁",
+      "🎯 🔴🪐",
+      "🦁👑 ❤️➕➕",
+      "🤏🤏 💓",
+      "💓💓 ▶️✅",
+      "💌🌱",
+      "🧱",
+      "👨"
     ]
   },
   "questions": {
@@ -85,7 +96,13 @@
     ],
     "emoji": [
       [2, "💗🎨", ["Pink", "Black", "Rang De Basanti", "Queen"], "Just the colour."],
-      [1, "🧱", ["Deewaar", "Sholay", "Baghban", "Mother India"], "Deewaar means wall.", 1]
+      [1, "👑👩", ["Queen", "Padmaavat", "English Vinglish", "Tanu Weds Manu"], "A queen."],
+      [1, "1️⃣2️⃣❌", ["12th Fail", "3 Idiots", "Super 30", "Chhichhore"], "Twelfth, fail."],
+      [1, "🤵🇮🇳", ["Mr. India", "Raja Hindustani", "Swades", "Don"], "Mister, India.", 1],
+      [2, "🚀➡️🔴", ["Mission Mangal", "Lakshya", "Swades", "Zero"], "A mission to the red planet. Mangal is Mars."],
+      [2, "🦁👑🪖", ["Shershaah", "Singh Is Kinng", "Simmba", "Uri: The Surgical Strike"], "Sher and shah, and he is a soldier."],
+      [1, "🧱🧱🧱🧱\n🧱🧱🧱🧱\n🧱🧱🧱🧱", ["Deewaar", "Sholay", "Baghban", "Mother India"], "Deewaar means wall.", 1],
+      [2, "👨‍👦", ["Paa", "Piku", "Baghban", "Jawan"], "Paa is father."]
     ]
   },
   "party": {}
