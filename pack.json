@@ -1,0 +1,41 @@
+{
+  "pack": "dress-circle",
+  "version": 1,
+  "updated": "31 Dec 2026",
+  "playlists": [
+    {"name": "Karaoke", "list": "PLxmjcPrQXhu0u3ATiozzz1Hqzj8ZZerOJ", "note": "Karaoke tracks: the music without the singing."},
+    {"name": "Instrumental", "list": "OLAK5uy_m0YTNWEN8Jzi9Y2q8ixqwSMYuYAfJ1ask", "note": "Instrumental versions: the tune played on instruments."}
+  ],
+  "questions": {
+    "songfilm": [
+      [1, "'Swag Se Swagat' is from which film?", ["Tiger Zinda Hai", "Sultan", "Bharat", "Race 3"], "Tiger Zinda Hai released in 2017."],
+      [2, "'Ilahi' is from which film?", ["Yeh Jawaani Hai Deewani", "Tamasha", "Wake Up Sid", "Highway"], "Yeh Jawaani Hai Deewani released in 2013."]
+    ],
+    "voices": [
+      [2, "Who sings 'Tum Kya Mile' with Shreya Ghoshal?", ["Arijit Singh", "Jubin Nautiyal", "Armaan Malik", "Vishal Mishra"], "From Rocky Aur Rani Kii Prem Kahaani."]
+    ],
+    "dance": [
+      [2, "Who dances 'What Jhumka?' with Alia Bhatt?", ["Ranveer Singh", "Ranbir Kapoor", "Varun Dhawan", "Vicky Kaushal"], "From Rocky Aur Rani Kii Prem Kahaani (2023)."]
+    ],
+    "story": [
+      [2, "Four friends from a small town in Punjab try to reach London by an illegal route.", ["Dunki", "Jawan", "Namastey London", "Airlift"], "Dunki released in 2023."]
+    ],
+    "whoplayed": [
+      [1, "Who played Pathaan?", ["Shah Rukh Khan", "Salman Khan", "Hrithik Roshan", "John Abraham"], "Pathaan released in 2023."],
+      [2, "Who played Rocky Randhawa in Rocky Aur Rani Kii Prem Kahaani?", ["Ranveer Singh", "Ranbir Kapoor", "Varun Dhawan", "Vicky Kaushal"], "Alia Bhatt played Rani."]
+    ],
+    "whichfilm": [
+      [1, "Pushpa Raj and Srivalli are from which film?", ["Pushpa", "RRR", "K.G.F", "Baahubali"], "Allu Arjun and Rashmika Mandanna played them."]
+    ],
+    "jodi": [
+      [2, "Who is the lead pair of Satyaprem Ki Katha?", ["Kartik Aaryan and Kiara Advani", "Kartik Aaryan and Sara Ali Khan", "Varun Dhawan and Kiara Advani", "Vicky Kaushal and Kiara Advani"], "They also starred together in Bhool Bhulaiyaa 2."]
+    ],
+    "directors": [
+      [2, "Who directed Dunki?", ["Rajkumar Hirani", "Atlee", "Siddharth Anand", "Imtiaz Ali"], "It was his first film with Shah Rukh Khan."]
+    ],
+    "scenes": [
+      [2, "A Punjabi boy and a Bengali girl dance together at a Durga Puja celebration, both dressed in red.", ["Rocky Aur Rani Kii Prem Kahaani", "Devdas", "Kahaani", "Piku"], "It is the film's big dance number near the end."]
+    ]
+  },
+  "party": {}
+}
