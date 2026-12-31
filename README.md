@@ -21,6 +21,11 @@ The Android app reads `pack.json` from this repository every time it opens.
 - `remove` (app version 1.8 and later): built-in questions to drop, by their exact question text, grouped by
   question type. A type is never taken below ten questions.
 
+- `v2` (app version 2.1 and later, which can draw pictures in the emoji round): a block with its own `questions`,
+  `replace` and `remove`, plus `skip` and `art`. For any question type named in `v2.skip` or `v2.questions`, these
+  versions ignore the top-level rows, which are kept emoji-only for older versions. `v2.art` adds drawings: each is a
+  list of `[fill colour, path]` layers on a 100 x 100 grid, used in a clue as `{name}`.
+
 Question types: songfilm, voices, dance, story, whoplayed, whichfilm, stars, jodi, emoji,
 english, directors, scenes, classics.
 

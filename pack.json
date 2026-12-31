@@ -1,6 +1,6 @@
 {
   "pack": "dress-circle",
-  "version": 7,
+  "version": 8,
   "updated": "31 Dec 2026",
   "playlists": [
     {"name": "Karaoke", "list": "PLxmjcPrQXhu0u3ATiozzz1Hqzj8ZZerOJ", "note": "Karaoke tracks: the music without the singing."},
@@ -11,6 +11,7 @@
     {"name": "Old Is gold musicals", "video": "_i0oA5YYf1Y", "note": "One long video with many songs. The app plays clips from different points in it."}
   ],
   "replace": ["emoji"],
+  "v2": {"skip": ["emoji"]},
   "questions": {
     "songfilm": [
       [1, "'Swag Se Swagat' is from which film?", ["Tiger Zinda Hai", "Sultan", "Bharat", "Race 3"], "Tiger Zinda Hai released in 2017."],
