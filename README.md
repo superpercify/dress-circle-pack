@@ -12,6 +12,12 @@ The Android app reads `pack.json` from this repository every time it opens.
   Add `, 1` at the end of a row for a film or song from before 2000.
 - `party`: extra cards for the party rounds (`act`, `step`, `hum`, `who`), each `[prompt, hint]`.
 
+- `replace` (app version 1.8 and later): a list of question types, for example `["emoji"]`. For each one the
+  app drops its built-in questions and uses only the rows given here under `questions`. At least ten rows are
+  needed, otherwise the built-in ones stay.
+- `remove` (app version 1.8 and later): built-in questions to drop, by their exact question text, grouped by
+  question type. A type is never taken below ten questions.
+
 Question types: songfilm, voices, dance, story, whoplayed, whichfilm, stars, jodi, emoji,
 english, directors, scenes, classics.
 
