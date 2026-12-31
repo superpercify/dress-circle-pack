@@ -7,6 +7,9 @@ The Android app reads `pack.json` from this repository every time it opens.
 
 - `updated`: the date shown inside the app.
 - `playlists`: the YouTube playlists offered in Apna Gaana. Each has a `name`, a `list` (the part after `list=` in a playlist link) and a short `note`.
+  In place of `list`, an entry can have `video` (app version 1.9 and later): the id of one long video that holds
+  many songs. The app then plays clips from different points in it. An optional `tracks` list of
+  `[start second, "song name"]` lets the app start each clip inside a song and show its name.
 - `questions`: extra quiz questions, grouped by question type. Each row is
   `[difficulty 1 to 3, question, [right answer, wrong, wrong, wrong], one-line fact]`.
   Add `, 1` at the end of a row for a film or song from before 2000.

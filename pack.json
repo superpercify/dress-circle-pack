@@ -1,11 +1,33 @@
 {
   "pack": "dress-circle",
-  "version": 1,
+  "version": 2,
   "updated": "31 Dec 2026",
   "playlists": [
     {"name": "Karaoke", "list": "PLxmjcPrQXhu0u3ATiozzz1Hqzj8ZZerOJ", "note": "Karaoke tracks: the music without the singing."},
-    {"name": "Instrumental", "list": "OLAK5uy_m0YTNWEN8Jzi9Y2q8ixqwSMYuYAfJ1ask", "note": "Instrumental versions: the tune played on instruments."}
+    {"name": "Instrumental", "list": "OLAK5uy_m0YTNWEN8Jzi9Y2q8ixqwSMYuYAfJ1ask", "note": "Instrumental versions: the tune played on instruments."},
+    {"name": "Old is gold karaoke", "list": "PLlzOJtxJbye5ez9bgmewlabncpi9ezsAl", "note": "Karaoke tracks of older songs."},
+    {"name": "Best of 90s musicals", "video": "9uS3o5YOR1U", "note": "One long video with many songs. The app plays clips from different points in it."},
+    {"name": "Best of 2000s musicals", "video": "kfEn5_XuYvs", "note": "One long video with many songs. The app plays clips from different points in it."},
+    {"name": "Old Is gold musicals", "video": "_i0oA5YYf1Y", "note": "One long video with many songs. The app plays clips from different points in it."}
   ],
+  "remove": {
+    "emoji": [
+      "🏃‍♂️💨 🥛 🏃‍♂️💨",
+      "🕰️ 👫🤝",
+      "💍 🥊🥇",
+      "⛏️👉",
+      "🙆‍♀️✅ 🕵️‍♀️",
+      "💇❌",
+      "😇🧎 🍾",
+      "🙋🙋",
+      "❤️🤤",
+      "🌅 ✅❌",
+      "☀️👨‍👦",
+      "⏳ ❤️‍🔥✅",
+      "🙋‍♂️✅❓",
+      "🌬️🏋️"
+    ]
+  },
   "questions": {
     "songfilm": [
       [1, "'Swag Se Swagat' is from which film?", ["Tiger Zinda Hai", "Sultan", "Bharat", "Race 3"], "Tiger Zinda Hai released in 2017."],
