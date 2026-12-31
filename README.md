@@ -1,6 +1,6 @@
-# Dress Circle online pack
+# Kia Scene Hai? online pack
 
-Extra questions, party cards and Apna Gaana playlists for the Dress Circle Bollywood game.
+Extra questions, party cards and Apna Gaana playlists for the Kia Scene Hai? Bollywood game (earlier called Dress Circle).
 The Android app reads `pack.json` from this repository every time it opens.
 
 ## What is in pack.json
